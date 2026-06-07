@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Transición suave al cambiar tema */
+* { transition-property: background-color, border-color, color; transition-duration: 200ms; }
