@@ -4,12 +4,12 @@ export default function PronosticoItem({ fecha, max, min, clima }) {
   })
   return (
     <div className="flex flex-col items-center gap-1 p-3
-                    bg-slate-700/40 dark:bg-slate-800/40
+                    bg-sky-900/40 dark:bg-blue-950/40
                     rounded-xl border border-slate-600/30
-                    hover:border-sky-500/50 transition-colors">
-      <p className="text-slate-400 text-xs font-medium capitalize">{dia}</p>
+                    hover:border-teal-500/50 transition-colors">
+      <p className="text-slate-100 text-sm font-medium capitalize">{dia}</p>
       <span className="text-2xl" role="img" aria-label={clima.desc}>{clima.icon}</span>
-      <p className="text-slate-300 text-xs">{clima.desc}</p>
+      <p className="text-slate-300 text-sm">{clima.desc}</p>
       <div className="flex gap-2 text-sm font-semibold mt-1">
         <span className="text-orange-400">{max}°</span>
         <span className="text-slate-500">/</span>

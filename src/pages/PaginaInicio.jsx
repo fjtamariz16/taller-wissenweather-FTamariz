@@ -39,10 +39,10 @@ export default function PaginaInicio() {
         <section className="text-center mb-10">
           <h1 className="text-4xl md:text-6xl font-bold text-white mb-3">
             {datos ? <>
-              <span className="text-sky-400">{datos.ciudad}</span>
+              <span className="text-teal-400">{datos.ciudad}</span>
             </> : 'WissenWeather'}
           </h1>
-          <p className="text-slate-400 text-lg">
+          <p className="text-slate-300 text-lg">
             Clima en tiempo real para Ecuador
           </p>
         </section>
@@ -51,7 +51,7 @@ export default function PaginaInicio() {
         {cargando && (
           <div className="flex flex-col items-center gap-4 py-20">
             <Spinner size="lg" />
-            <p className="text-slate-400">Cargando clima...</p>
+            <p className="text-slate-300">Cargando clima...</p>
           </div>
         )}
 
@@ -70,7 +70,7 @@ export default function PaginaInicio() {
         <p className="text-center text-slate-500 text-sm">
           Datos proporcionados por{' '}
           <a href="https://open-meteo.com" target="_blank" rel="noopener noreferrer"
-             className="text-sky-400 hover:text-sky-300 transition-colors">
+             className="text-teal-400 hover:text-teal-300 transition-colors">
             Open-Meteo
           </a>{' '}
           — API gratuita y de código abierto.

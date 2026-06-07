@@ -3,8 +3,8 @@ import PronosticoItem from '../molecules/PronosticoItem'
 export default function PronosticoGrid({ pronostico }) {
   return (
     <section aria-labelledby="pronostico-titulo"
-             className="bg-slate-800/60 dark:bg-slate-900/60
-                        border border-slate-700/50 rounded-2xl p-6">
+             className="bg-cyan-950/30 dark:bg-indigo-950/20
+                        border border-teal-700/80 rounded-2xl p-6">
       <h2 id="pronostico-titulo"
           className="text-white font-semibold mb-4 flex items-center gap-2">
         <span aria-hidden="true">📅</span>
