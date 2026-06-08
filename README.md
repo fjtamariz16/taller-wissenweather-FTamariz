@@ -6,10 +6,10 @@ Landing page con clima en tiempo real para ciudades de Ecuador.
 React 19 · Vite · Tailwind CSS · Open-Meteo API · react-helmet-async
 
 ## Lighthouse scores
-- Performance:    ___
-- Accessibility:  ___
-- Best Practices: ___
-- SEO:            ___
+- Performance:    93
+- Accessibility:  100
+- Best Practices: 100
+- SEO:            91
 
 ## Cómo ejecutar
 npm install && npm run dev
